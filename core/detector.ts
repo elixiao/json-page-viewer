@@ -48,7 +48,7 @@ export function extract(doc: Document): string | null {
   if ([...container.childNodes].some((node) => node.nodeType !== 3)) return null
   const source = container.textContent ?? ''
   if (!/^[\x20\t\r\n]*[{[]/.test(source)) return null
-  // Already decoded HTML entities cannot be recovered from DOM (see README).
+  // Already decoded HTML entities cannot be recovered from DOM (see docs/usage.md).
   if (
     contentType === 'text/html' &&
     /&(?:#\d+|#x[\da-f]+|[a-z][\da-z]*);/i.test(source)
