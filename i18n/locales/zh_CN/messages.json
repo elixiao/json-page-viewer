@@ -1,0 +1,290 @@
+{
+  "readJsonFailed": {
+    "message": "无法读取 JSON"
+  },
+  "oneFile": {
+    "message": "请一次选择一个 JSON 文件"
+  },
+  "fileTooLarge": {
+    "message": "文件超过 20 MB，请选择较小的 JSON 文件"
+  },
+  "fileReadFailed": {
+    "message": "文件读取失败，请重新选择"
+  },
+  "editJson": {
+    "message": "编辑 JSON"
+  },
+  "localOnly": {
+    "message": "仅在本机处理"
+  },
+  "viewerTitle": {
+    "message": "JSON 查看器"
+  },
+  "editorWrap": {
+    "message": "自动换行"
+  },
+  "editorFind": {
+    "message": "在编辑器中查找"
+  },
+  "editorFindPlaceholder": {
+    "message": "查找文本（区分大小写）"
+  },
+  "editorFindPrevious": {
+    "message": "上一个"
+  },
+  "editorFindNext": {
+    "message": "下一个"
+  },
+  "editorFindClose": {
+    "message": "关闭"
+  },
+  "editorFindEmpty": {
+    "message": "无匹配结果"
+  },
+  "editorFormat": {
+    "message": "格式化"
+  },
+  "editorJumpToError": {
+    "message": "跳到第 $1 行，第 $2 列"
+  },
+  "editorDecorationPaused": {
+    "message": "行号和语法高亮已暂停。"
+  },
+  "jsonContent": {
+    "message": "JSON 内容"
+  },
+  "editorLoadFile": {
+    "message": "从文件加载"
+  },
+  "unescapedPastedJson": {
+    "message": "已去除一层转义"
+  },
+  "editorPreview": {
+    "message": "预览"
+  },
+  "clear": {
+    "message": "清空"
+  },
+  "discardChanges": {
+    "message": "放弃修改"
+  },
+  "readingFile": {
+    "message": "正在读取文件…"
+  },
+  "copyFailed": {
+    "message": "复制未成功，请切换原文后手动选择复制"
+  },
+  "copiedClipboard": {
+    "message": "已复制到剪贴板"
+  },
+  "object": {
+    "message": "对象"
+  },
+  "array": {
+    "message": "数组"
+  },
+  "searchJson": {
+    "message": "搜索 JSON"
+  },
+  "searchInput": {
+    "message": "搜索键名或值"
+  },
+  "noMatches": {
+    "message": "无匹配结果"
+  },
+  "searchAll": {
+    "message": "搜索全部节点"
+  },
+  "previous": {
+    "message": "上一个"
+  },
+  "next": {
+    "message": "下一个"
+  },
+  "clearSearch": {
+    "message": "清除搜索"
+  },
+  "closeSearch": {
+    "message": "关闭搜索"
+  },
+  "duplicatePath": {
+    "message": "（重复键，路径不唯一）"
+  },
+  "closeNotice": {
+    "message": "关闭提示"
+  },
+  "jsonActions": {
+    "message": "JSON 操作"
+  },
+  "backToTree": {
+    "message": "返回树形"
+  },
+  "wrapLines": {
+    "message": "自动换行"
+  },
+  "expandDepth": {
+    "message": "展开层级"
+  },
+  "collapseAll": {
+    "message": "全部折叠"
+  },
+  "expandAll": {
+    "message": "全部展开"
+  },
+  "expandOptions": {
+    "message": "展开层级选项"
+  },
+  "search": {
+    "message": "搜索"
+  },
+  "searchShortcut": {
+    "message": "搜索 (Ctrl/Cmd+F)"
+  },
+  "copyOriginal": {
+    "message": "复制原文"
+  },
+  "copyFormatted": {
+    "message": "复制完整格式化 JSON"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "copy": {
+    "message": "复制"
+  },
+  "moreActions": {
+    "message": "更多操作"
+  },
+  "fullWidth": {
+    "message": "全宽显示"
+  },
+  "viewOriginal": {
+    "message": "查看原文"
+  },
+  "copyValue": {
+    "message": "复制值"
+  },
+  "copyMinified": {
+    "message": "复制值（压缩）"
+  },
+  "copyText": {
+    "message": "复制文本（去引号）"
+  },
+  "copyJsonPath": {
+    "message": "复制 JSONPath"
+  },
+  "copyJqPath": {
+    "message": "复制 jq 路径"
+  },
+  "copyJsPath": {
+    "message": "复制 JS 访问路径"
+  },
+  "nodeActions": {
+    "message": "节点操作"
+  },
+  "duplicateNote": {
+    "message": "同级存在重复键，路径无法唯一定位该节点"
+  },
+  "invalidTimestamp": {
+    "message": "无法转换：需要有效范围内的安全整数（秒或毫秒）"
+  },
+  "timestampDetails": {
+    "message": "时间戳解释"
+  },
+  "timestampUnit": {
+    "message": "时间戳单位"
+  },
+  "timestampZone": {
+    "message": "时间戳时区"
+  },
+  "seconds": {
+    "message": "秒"
+  },
+  "milliseconds": {
+    "message": "毫秒"
+  },
+  "hideTimestamp": {
+    "message": "收起时间解释"
+  },
+  "collapsedNotice": {
+    "message": "已折叠全部节点"
+  },
+  "expandedNotice": {
+    "message": "已全部展开；长列表可点击“显示更多”"
+  },
+  "charLimit": {
+    "message": "JSON 超过 500 万字符"
+  },
+  "structureLimit": {
+    "message": "JSON 结构超过安全处理上限"
+  },
+  "containerOnly": {
+    "message": "只处理对象或数组"
+  },
+  "importHint": {
+    "message": "粘贴 JSON，或将文件拖到这里。数据仅在本机处理，不上传、不保存历史记录。"
+  },
+  "expandLevels": {
+    "message": "展开 $1 层"
+  },
+  "namedNodeActions": {
+    "message": "$1 的节点操作"
+  },
+  "items": {
+    "message": "$1 项"
+  },
+  "previousBatch": {
+    "message": "上一批（前面还有 $1 项）"
+  },
+  "startingItem": {
+    "message": "当前从第 $1 项开始"
+  },
+  "showMore": {
+    "message": "显示更多（剩余 $1 项）"
+  },
+  "inspectTimestamp": {
+    "message": "按时间查看 $1"
+  },
+  "unit": {
+    "message": "单位"
+  },
+  "timeZone": {
+    "message": "时区"
+  },
+  "localZone": {
+    "message": "本地（$1）"
+  },
+  "invalidJson": {
+    "message": "无效 JSON，位置 $1"
+  },
+  "extensionName": {
+    "message": "JSON Page Viewer"
+  },
+  "extensionDescription": {
+    "message": "自动格式化 JSON 页面，支持全文搜索、节点与路径复制、时间戳查看，以及粘贴和文件导入。数据仅在本机处理。"
+  },
+  "openViewer": {
+    "message": "打开 JSON 查看器"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "automaticLanguage": {
+    "message": "自动"
+  },
+  "languageName": {
+    "message": "简体中文"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "themeSystem": {
+    "message": "跟随系统"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  }
+}

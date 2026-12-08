@@ -1,0 +1,25 @@
+node_modules/
+.output/
+.wxt/
+.DS_Store
+artifacts/
+*.zip
+
+# Local credentials and session exports
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.session-export/
+
+# Local logs
+*.log
+
+# Personal documents and local-only files
+/.local/
+/release/
+
+/public/_locales/
+/dist/
+/i18n/catalogs.ts

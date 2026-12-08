@@ -1,0 +1,55 @@
+{
+  "name": "json-page-viewer",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.25.1",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "postinstall": "node scripts/generate-locales.mjs && wxt prepare",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:browser": "pnpm run build && node --import tsx tests/browser.ts",
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run format:check && pnpm run test && pnpm run build && pnpm run build:web",
+    "dev:web": "vite --config vite.web.config.ts",
+    "build:web": "vite build --config vite.web.config.ts",
+    "preview:web": "vite preview --config vite.web.config.ts",
+    "predev": "node scripts/generate-locales.mjs",
+    "prebuild": "node scripts/generate-locales.mjs",
+    "prezip": "node scripts/generate-locales.mjs",
+    "predev:web": "node scripts/generate-locales.mjs",
+    "prebuild:web": "node scripts/generate-locales.mjs",
+    "pretypecheck": "node scripts/generate-locales.mjs",
+    "pretest": "node scripts/generate-locales.mjs",
+    "test:web:browser": "pnpm run build:web && node --import tsx tests/web-browser.ts"
+  },
+  "dependencies": {
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.5.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "eslint": "^10.10.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "playwright": "^1.63.0",
+    "prettier": "^3.9.6",
+    "tsx": "^4.23.13",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.70.0",
+    "wxt": "^0.21.4",
+    "vite": "^8.3.0"
+  }
+}

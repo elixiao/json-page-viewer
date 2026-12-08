@@ -1,0 +1,11 @@
+node_modules/
+.output/
+.wxt/
+artifacts/
+pnpm-lock.yaml
+
+.local/
+
+dist/
+public/_locales/
+i18n/catalogs.ts

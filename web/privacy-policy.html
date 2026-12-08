@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="JSON Page Viewer 隐私政策：JSON 在本机处理，不上传、不保存内容历史。"
+    />
+    <title>JSON Page Viewer Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      body {
+        max-width: 760px;
+        margin: 48px auto;
+        padding: 0 24px 48px;
+        color: CanvasText;
+        background: Canvas;
+      }
+      a {
+        color: LinkText;
+      }
+      h1,
+      h2 {
+        line-height: 1.3;
+      }
+      h2 {
+        margin-top: 2em;
+      }
+      .contact {
+        border-left: 3px solid #6b8afd;
+        padding-left: 16px;
+      }
+      .back {
+        display: inline-block;
+        margin-bottom: 20px;
+      }
+      hr {
+        margin: 48px 0;
+        opacity: 0.3;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="back" href="./">← 返回 JSON Page Viewer</a>
+    <main>
+      <h1>JSON Page Viewer 隐私政策</h1>
+      <p>生效日期：2026 年 12 月 6 日</p>
+      <p>
+        JSON Page Viewer 是一款在浏览器中识别并展示 JSON 页面的 Chrome 扩展。它也提供粘贴或选择本地 JSON
+        文件的查看入口。本政策说明扩展处理哪些数据以及如何处理。
+      </p>
+
+      <h2>扩展处理的数据</h2>
+      <ul>
+        <li>
+          <strong>网页内容：</strong>扩展在用户打开的 HTTP 或 HTTPS 页面中检查页面文本，以判断它是否为
+          JSON。只有符合条件的 JSON 页面才会被格式化展示。页面文本和解析结果只在当前浏览器页面内存中处理；
+          扩展不会收集页面 URL、浏览历史或页面内容，也不会将这些数据发送给开发者或第三方。
+        </li>
+        <li>
+          <strong>用户选择的内容：</strong>在扩展查看器中，用户可以粘贴文本或选择本地 JSON 文件。内容仅在当前
+          标签页内存中处理。扩展不会上传、保存内容历史，关闭或刷新标签页后，编辑内容会被丢弃。
+        </li>
+        <li>
+          <strong>偏好设置：</strong>扩展使用 Chrome <code>storage.local</code>
+          保存默认展开层数、主题和界面语言。这些设置保留在用户的浏览器配置中，不包含 JSON 内容。
+        </li>
+        <li>
+          <strong>剪贴板：</strong>只有在用户点击复制操作时，扩展才会将所选 JSON 文本写入系统剪贴板。
+        </li>
+      </ul>
+
+      <h2>数据共享与网络传输</h2>
+      <p>
+        扩展不会向开发者或第三方出售、共享或传输上述内容。扩展不包含账号、广告、分析或遥测功能，也不会自行发起
+        网络请求来获取或上传 JSON 内容。
+      </p>
+      <p>
+        扩展遵守 Chrome Web Store 用户数据政策的 Limited Use 要求。数据仅用于扩展页面 JSON 查看这一单一用途，
+        不用于广告、用户画像或其他无关目的。
+      </p>
+
+      <h2>权限</h2>
+      <p>
+        扩展需要在 HTTP 和 HTTPS 页面运行，以便识别页面中的 JSON。扩展只在浏览器允许注入的页面执行识别；不会请求
+        页面之外的接口或读取网站存储。<code>storage</code> 权限仅用于保存上述偏好设置。访问本地文件 URL 需要用户在
+        Chrome 扩展设置中单独开启相应选项。
+      </p>
+
+      <h2>数据保留与安全</h2>
+      <p>
+        网页文本和用户导入的 JSON 只在当前标签页处理，不会被扩展持久化。偏好设置可通过 Chrome 的扩展数据管理功能
+        删除。扩展依赖随安装包分发，在本地完成 JSON 解析和展示。
+      </p>
+
+      <h2>政策变更与联系</h2>
+      <p>如果扩展的数据处理方式发生变化，本政策会相应更新，并在扩展商店页面提供最新版本。</p>
+      <p class="contact">隐私问题或请求请联系：<a href="mailto:elixiao@gmail.com">elixiao@gmail.com</a></p>
+
+      <hr />
+
+      <h1 lang="en">JSON Page Viewer Privacy Policy</h1>
+      <p lang="en">Effective date: December 6, 2026</p>
+      <p lang="en">
+        JSON Page Viewer is a Chrome extension that detects and displays JSON pages in the browser. It also provides a
+        viewer for JSON text pasted or loaded from a local file. This policy explains what data the extension handles
+        and how it is handled.
+      </p>
+
+      <h2 lang="en">Data handled by the extension</h2>
+      <ul lang="en">
+        <li>
+          <strong>Webpage content:</strong> The extension checks text in pages the user opens over HTTP or HTTPS to
+          determine whether a page contains JSON. It formats only pages that qualify. Page text and parsed data are
+          processed in the current browser page's memory. The extension does not collect page URLs, browsing history,
+          or page content, and does not send them to the developer or third parties.
+        </li>
+        <li>
+          <strong>Content provided by the user:</strong> In the extension's viewer, the user may paste text or select a
+          local JSON file. The content is processed in memory in the current tab. The extension does not upload it or
+          keep a content history. Edited content is discarded when the tab is closed or refreshed.
+        </li>
+        <li>
+          <strong>Preferences:</strong> The extension uses Chrome <code>storage.local</code> to save the default
+          expansion depth, theme, and interface language. These settings remain in the user's browser profile and do
+          not include JSON content.
+        </li>
+        <li>
+          <strong>Clipboard:</strong> The extension writes JSON text to the system clipboard only when the user
+          chooses a copy action.
+        </li>
+      </ul>
+
+      <h2 lang="en">Sharing and network transfers</h2>
+      <p lang="en">
+        The extension does not sell, share, or transmit the content described above to the developer or third parties.
+        It has no account, advertising, analytics, or telemetry features, and does not make its own network requests to
+        fetch or upload JSON content.
+      </p>
+      <p lang="en">
+        The extension complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. Data
+        is used only for the extension's single purpose of viewing JSON pages, and is not used for advertising,
+        profiling, or unrelated purposes.
+      </p>
+
+      <h2 lang="en">Permissions</h2>
+      <p lang="en">
+        The extension needs to run on HTTP and HTTPS pages to identify JSON content. It performs detection only on pages
+        where the browser permits extension scripts to run; it does not request APIs outside the page or read website
+        storage. The <code>storage</code> permission is used only for the preferences listed above. Access to local file
+        URLs requires the user to enable the corresponding option in Chrome's extension settings.
+      </p>
+
+      <h2 lang="en">Retention and security</h2>
+      <p lang="en">
+        Webpage text and user-provided JSON are processed in the current tab and are not persisted by the extension.
+        Preferences can be removed through Chrome's extension data controls. The extension's dependencies are
+        distributed with the installation package, and JSON parsing and display happen locally.
+      </p>
+
+      <h2 lang="en">Changes and contact</h2>
+      <p lang="en">
+        If the extension's data practices change, this policy will be updated and the latest version will be linked from
+        the extension's store listing.
+      </p>
+      <p lang="en" class="contact">
+        For privacy questions or requests, contact:
+        <a href="mailto:elixiao@gmail.com">elixiao@gmail.com</a>.
+      </p>
+    </main>
+  </body>
+</html>

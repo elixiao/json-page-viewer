@@ -1,0 +1,290 @@
+{
+  "readJsonFailed": {
+    "message": "Unable to read JSON"
+  },
+  "oneFile": {
+    "message": "Please select one JSON file at a time"
+  },
+  "fileTooLarge": {
+    "message": "File exceeds 20 MB. Please select a smaller JSON file."
+  },
+  "fileReadFailed": {
+    "message": "Unable to read the file. Please select it again."
+  },
+  "editJson": {
+    "message": "Edit JSON"
+  },
+  "localOnly": {
+    "message": "Processed locally"
+  },
+  "viewerTitle": {
+    "message": "JSON Viewer"
+  },
+  "editorWrap": {
+    "message": "Wrap lines"
+  },
+  "editorFind": {
+    "message": "Find in editor"
+  },
+  "editorFindPlaceholder": {
+    "message": "Find text (case-sensitive)"
+  },
+  "editorFindPrevious": {
+    "message": "Previous"
+  },
+  "editorFindNext": {
+    "message": "Next"
+  },
+  "editorFindClose": {
+    "message": "Close"
+  },
+  "editorFindEmpty": {
+    "message": "No matches"
+  },
+  "editorFormat": {
+    "message": "Format"
+  },
+  "editorJumpToError": {
+    "message": "Go to line $1, column $2"
+  },
+  "editorDecorationPaused": {
+    "message": "Line numbers and syntax highlighting are paused."
+  },
+  "jsonContent": {
+    "message": "JSON content"
+  },
+  "editorLoadFile": {
+    "message": "Load from file"
+  },
+  "unescapedPastedJson": {
+    "message": "One layer of escaping removed"
+  },
+  "editorPreview": {
+    "message": "Preview"
+  },
+  "clear": {
+    "message": "Clear"
+  },
+  "discardChanges": {
+    "message": "Discard changes"
+  },
+  "readingFile": {
+    "message": "Reading file…"
+  },
+  "copyFailed": {
+    "message": "Copy failed. View the original and select text to copy manually."
+  },
+  "copiedClipboard": {
+    "message": "Copied to clipboard"
+  },
+  "object": {
+    "message": "Object"
+  },
+  "array": {
+    "message": "Array"
+  },
+  "searchJson": {
+    "message": "Search JSON"
+  },
+  "searchInput": {
+    "message": "Search keys or values"
+  },
+  "noMatches": {
+    "message": "No matches"
+  },
+  "searchAll": {
+    "message": "Search all nodes"
+  },
+  "previous": {
+    "message": "Previous"
+  },
+  "next": {
+    "message": "Next"
+  },
+  "clearSearch": {
+    "message": "Clear search"
+  },
+  "closeSearch": {
+    "message": "Close search"
+  },
+  "duplicatePath": {
+    "message": "(Duplicate key; path is ambiguous)"
+  },
+  "closeNotice": {
+    "message": "Dismiss notice"
+  },
+  "jsonActions": {
+    "message": "JSON actions"
+  },
+  "backToTree": {
+    "message": "Back to tree"
+  },
+  "wrapLines": {
+    "message": "Wrap lines"
+  },
+  "expandDepth": {
+    "message": "Expansion depth"
+  },
+  "collapseAll": {
+    "message": "Collapse all"
+  },
+  "expandAll": {
+    "message": "Expand all"
+  },
+  "expandOptions": {
+    "message": "Expansion depth options"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "searchShortcut": {
+    "message": "Search (Ctrl/Cmd+F)"
+  },
+  "copyOriginal": {
+    "message": "Copy original"
+  },
+  "copyFormatted": {
+    "message": "Copy formatted JSON"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "moreActions": {
+    "message": "More actions"
+  },
+  "fullWidth": {
+    "message": "Full width"
+  },
+  "viewOriginal": {
+    "message": "View original"
+  },
+  "copyValue": {
+    "message": "Copy value"
+  },
+  "copyMinified": {
+    "message": "Copy minified value"
+  },
+  "copyText": {
+    "message": "Copy text without quotes"
+  },
+  "copyJsonPath": {
+    "message": "Copy JSONPath"
+  },
+  "copyJqPath": {
+    "message": "Copy jq path"
+  },
+  "copyJsPath": {
+    "message": "Copy JS access path"
+  },
+  "nodeActions": {
+    "message": "Node actions"
+  },
+  "duplicateNote": {
+    "message": "Duplicate sibling keys prevent this path from uniquely identifying the node."
+  },
+  "invalidTimestamp": {
+    "message": "Cannot convert: enter a safe integer in the valid range (seconds or milliseconds)."
+  },
+  "timestampDetails": {
+    "message": "Timestamp details"
+  },
+  "timestampUnit": {
+    "message": "Timestamp unit"
+  },
+  "timestampZone": {
+    "message": "Timestamp time zone"
+  },
+  "seconds": {
+    "message": "Seconds"
+  },
+  "milliseconds": {
+    "message": "Milliseconds"
+  },
+  "hideTimestamp": {
+    "message": "Hide timestamp details"
+  },
+  "collapsedNotice": {
+    "message": "All nodes collapsed"
+  },
+  "expandedNotice": {
+    "message": "All nodes expanded. Use “Show more” for long lists."
+  },
+  "charLimit": {
+    "message": "JSON exceeds 5 million characters"
+  },
+  "structureLimit": {
+    "message": "JSON structure exceeds safe processing limits"
+  },
+  "containerOnly": {
+    "message": "Only objects or arrays are supported"
+  },
+  "importHint": {
+    "message": "Paste JSON or drop a file here. Data is processed locally, never uploaded, and no history is saved."
+  },
+  "expandLevels": {
+    "message": "Expand $1 levels"
+  },
+  "namedNodeActions": {
+    "message": "Node actions for $1"
+  },
+  "items": {
+    "message": "$1 items"
+  },
+  "previousBatch": {
+    "message": "Previous batch ($1 earlier items)"
+  },
+  "startingItem": {
+    "message": "Starting at item $1"
+  },
+  "showMore": {
+    "message": "Show more ($1 remaining items)"
+  },
+  "inspectTimestamp": {
+    "message": "Inspect $1 as a timestamp"
+  },
+  "unit": {
+    "message": "Unit"
+  },
+  "timeZone": {
+    "message": "Time zone"
+  },
+  "localZone": {
+    "message": "Local ($1)"
+  },
+  "invalidJson": {
+    "message": "Invalid JSON at position $1"
+  },
+  "extensionName": {
+    "message": "JSON Page Viewer"
+  },
+  "extensionDescription": {
+    "message": "Format JSON pages, search, copy values and paths, inspect timestamps, and import JSON. All processing stays local."
+  },
+  "openViewer": {
+    "message": "Open JSON Viewer"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "automaticLanguage": {
+    "message": "Auto"
+  },
+  "languageName": {
+    "message": "English"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "themeSystem": {
+    "message": "System"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  }
+}
